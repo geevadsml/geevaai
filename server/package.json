@@ -1,0 +1,66 @@
+{
+  "name": "geevaai-server",
+  "version": "1.0.0",
+  "description": "GeevaAI Express Server",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx watch index.ts",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts",
+    "test": "jest",
+    "test-server": "node test-server.js",
+    "test:firebase": "tsx test-firebase.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.1",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.17.3",
+    "firebase-admin": "^12.0.0",
+    "zod": "^3.22.4",
+    "nanoid": "^5.0.4",
+    "@neondatabase/serverless": "^0.9.0",
+    "drizzle-orm": "^0.29.0",
+    "drizzle-zod": "^0.5.0",
+    "ws": "^8.14.2",
+    "passport": "^0.7.0",
+    "openid-client": "^5.6.0",
+    "memoizee": "^0.4.15",
+    "connect-pg-simple": "^9.0.0",
+    "vite": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/morgan": "^1.9.9",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express-session": "^1.17.10",
+    "@types/node": "^20.10.0",
+    "@types/ws": "^8.5.10",
+    "@types/passport": "^1.0.16",
+    "typescript": "^5.3.2",
+    "tsx": "^4.6.2",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "typescript",
+    "ai",
+    "chatbot"
+  ],
+  "author": "GeevaAI Team",
+  "license": "MIT"
+}
